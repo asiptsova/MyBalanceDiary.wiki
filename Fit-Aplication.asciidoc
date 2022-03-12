@@ -1,0 +1,25 @@
+Welcome to the MyBalanceDiary wiki!
+
+ Skład grupy: Yanina Asiptsova, Anastasiya Maksimenka
+ Rodzaj aplikacji: mobilna(Android)
+ Języki programowania i użyte technologie: Java, Firebase
+ API Food : Nutritionix
+ Logowanie:E-mail, Google
+
+
+
+Aplikacja mobilna “MyBalanceDiary”, która służy do śledzenia danych dotyczących kondycji fizycznej z możliwościami:
+
+* Tworzenie konta użytkownika z możliwością wyboru wagi, wzrostu, wieku, płci i celu do spersonalizowanego doboru parametrów.
+
+* Liczenie dziennej liczby kalorii, żeby kontrolować swoje żywienie(dodanie produktów lub wybór z listy przepisów z funkcją przechowywania już wybranych dań). Informacje o białkach, tłuszczach i węglowodanach spożytych w trakcie dnia wraz z kontrola tych proporcji.
+
+* Kontrola wagi (utrzymanie obecnej wagi, utrata wagi, przyrost wagi).
+
+* Liczenie wypitej wody i przypominanie w wybranym zakresie czasu o tym, że trzeba je wypić. Tą funkcję można ręczne regulować według potrzeb użytkownika.
+
+* Informacje statystyczne (progres) za wybrany odcinek czasu(dzień, tydzień, miesiąc). Do tego przybliżony czas osiągnięcia celu.
+
+* Przechowywanie danych o okresie dla kobiet (kalendarz z funkcją dodania notatek ). Możliwość dla par wspólnego konta.
+
+W dodatek w trakcie robienia programu możliwe dodania nowych funkcji.
